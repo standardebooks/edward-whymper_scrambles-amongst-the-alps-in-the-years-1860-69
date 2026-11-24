@@ -71,7 +71,7 @@
 		<dc:source>https://archive.org/details/scramblesamongst0000unse_l2h0</dc:source>
 		<!-- foldout maps at the end of the book, scans from the first edition -->
 		<dc:source>https://archive.org/details/scramblesamongst00whym</dc:source>
-		<meta property="schema:wordCount">139495</meta>
+		<meta property="schema:wordCount">139489</meta>
 		<meta property="schema:educationalLevel">66.47</meta>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
