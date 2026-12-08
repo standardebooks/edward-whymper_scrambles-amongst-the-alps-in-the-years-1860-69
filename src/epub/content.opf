@@ -41,18 +41,18 @@
 		<meta property="file-as" refines="#title-short">Scrambles Amongst the Alps</meta>
 		<meta property="title-type" refines="#title-short">short</meta>
 		<dc:subject id="subject-1">Whymper, Edward, 1840-1911</dc:subject>
-		<dc:subject id="subject-2">Mountaineering</dc:subject>
-		<dc:subject id="subject-3">Mountaineering--Alps</dc:subject>
-		<dc:subject id="subject-4">Mountaineers--Biography</dc:subject>
-		<dc:subject id="subject-5">Alps--Description and travel</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">n84228331</meta>
+		<dc:subject id="subject-2">Mountaineering</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85087816</meta>
+		<dc:subject id="subject-3">Mountaineering--Alps</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">Mountaineers--Biography</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008108044</meta>
+		<dc:subject id="subject-5">Alps--Description and travel</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2007101024</meta>
 		<meta property="schema:genre">Memoir</meta>
